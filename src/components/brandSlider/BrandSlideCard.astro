@@ -19,7 +19,6 @@ const isExternalLink = slide.link.startsWith("http");
     class:list={[
         "carousel-item",
         "brand-slide",
-        slide.name === "Unidos Por Quibdó" && "brand-slide-upq",
         active && "active",
     ]}
 >
@@ -67,12 +66,7 @@ const isExternalLink = slide.link.startsWith("http");
                 href={slide.link}
                 target={isExternalLink ? "_blank" : undefined}
                 rel={isExternalLink ? "noopener noreferrer" : undefined}
-                class:list={[
-                    "btn",
-                    "brand-slider-btn",
-                    slide.name === "Unidos Por Quibdó" &&
-                        "brand-slider-btn-upq",
-                ]}
+                class="btn brand-slider-btn"
                 aria-label={`${slide.linkLabel}: ${slide.name}`}
             >
                 {slide.linkLabel}

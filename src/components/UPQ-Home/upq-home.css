@@ -1,0 +1,134 @@
+.upq-home {
+    position: relative;
+    height: 100vh;
+    min-height: 650px;
+    overflow: hidden;
+    background-color: var(--bc-black);
+}
+
+.upq-home-picture,
+.upq-home-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.upq-home-image {
+    z-index: 0;
+    object-fit: cover;
+}
+
+.upq-home-overlay {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.76) 0%,
+        rgba(0, 0, 0, 0.56) 52%,
+        rgba(0, 0, 0, 0.28) 100%
+    );
+    pointer-events: none;
+}
+
+.upq-home-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding: 0 1.5rem;
+}
+
+.upq-home-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.upq-home-copy {
+    width: 100%;
+    max-width: 1200px;
+    color: var(--bc-white);
+}
+
+.upq-home-copy h1,
+.upq-home-copy p {
+    margin: 0;
+    font-size: clamp(2.7rem, 7.3vw, 6.8rem);
+    font-weight: 700;
+    line-height: 0.96;
+    letter-spacing: -0.06em;
+    text-wrap: balance;
+    text-transform: uppercase;
+    text-shadow: 0 3px 24px rgba(0, 0, 0, 0.4);
+}
+
+.upq-home-copy h1 {
+    margin-bottom: 0.12em;
+}
+
+.upq-home-copy p {
+    max-width: 1200px;
+    color: var(--bc-yellow);
+}
+
+.upq-home-btn {
+    min-width: 230px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0.9rem 1.4rem;
+    border: 1px solid var(--bc-yellow);
+    border-radius: 50px;
+    background-color: var(--bc-yellow);
+    color: var(--bc-black);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-decoration: none;
+    transition:
+        color 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+.upq-home-btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(0.94);
+    border-color: var(--bc-yellow);
+    background-color: var(--bc-yellow);
+    color: var(--bc-black);
+}
+
+@media (max-width: 767.98px) {
+    .upq-home {
+        height: 100svh;
+        min-height: 600px;
+    }
+
+    .upq-home-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.72) 0%,
+            rgba(0, 0, 0, 0.48) 100%
+        );
+    }
+
+    .upq-home-copy h1,
+    .upq-home-copy p {
+        font-size: clamp(2.8rem, 12vw, 5rem);
+    }
+
+    .upq-home-btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,45 @@
+---
+import "./upq-home.css";
+
+const slide = {
+    name: "Unidos Por Quibdó",
+    text: "",
+    image: "/images/upq/black_criss_unidos_por_quibdo.webp",
+    mobileImage: "/images/upq/black_criss_unidos_por_quibdo.webp",
+    link: "/unidos-por-quibdo/",
+    linkLabel: "Descubre más aquí",
+};
+---
+
+<section class="upq-home" aria-label={slide.name}>
+    <picture class="upq-home-picture">
+        <source media="(max-width: 767.98px)" srcset={slide.mobileImage} />
+        <img
+            src={slide.image}
+            width="1920"
+            height="1080"
+            alt={slide.name}
+            class="upq-home-image"
+            fetchpriority="high"
+            decoding="async"
+        />
+    </picture>
+
+    <div class="upq-home-overlay"></div>
+
+    <div class="upq-home-container">
+        <div class="upq-home-content">
+            <div class="upq-home-copy">
+                <h1>{slide.name}</h1>
+                <p>{slide.text}</p>
+            </div>
+            <a
+                href={slide.link}
+                class="btn upq-home-btn"
+                aria-label={`${slide.linkLabel}: ${slide.name}`}
+            >
+                {slide.linkLabel}
+            </a>
+        </div>
+    </div>
+</section>
